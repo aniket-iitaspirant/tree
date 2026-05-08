@@ -1,0 +1,37 @@
+.div1{
+    height: 400px;
+    width: 400px;
+    background-color: #08b308;
+    margin: auto;
+    margin-top: 259px;
+}
+
+.circle1{
+    height: 250px;
+    width: 250px;
+    background-color: #08b308;
+    border-radius: 300px;
+    margin-top: -502px;
+    position: absolute;
+    margin-left: 616px;
+}
+
+.circle2{
+    height: 200px;
+    width: 200px;
+    background-color: #08b308;
+    border-radius: 300px;
+    margin-top: -427px;
+    position: absolute;
+    margin-left: 30%;
+}
+
+.circle3{
+    height: 230px;
+    width: 230px;
+    background-color: #08b308;
+    border-radius: 300px;
+    margin-top: -421px;
+    position: absolute;
+    margin-left: 54%;
+}
